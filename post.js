@@ -1,0 +1,17 @@
+const params = new URLSearchParams(window.location.search);
+const id = Number(params.get("id"));
+const container = document.getElementById("post");
+
+const post = POSTS.find(p => p.id === id);
+
+if (!post) {
+    container.innerHTML = "<p>Post not found. <a href='index.html'>Back to home</a></p>";
+} else {
+    document.title = post.title + " — My Blog";
+    container.innerHTML = `
+    <h1>${post.title}</h1>
+    <p style="color:#888;font-size:14px;margin-bottom:24px;">${post.date}</p>
+    ${post.content.map(p => `<p style="margin-bottom:16px;">${p}</p>`).join("")}
+    <p style="margin-top:32px;"><a href="index.html">← Back to all posts</a></p>
+  `;
+}
