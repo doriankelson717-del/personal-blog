@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #fafafa;
+  color: #1a1a1a;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+  position: sticky;
+  top: 0;
+}
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+nav a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+nav a:hover {
+  color: #1a1a1a;
+}
+
+
+main {
+  padding: 40px 0 60px;
+}
+main h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+/* Post list */
+.post-card {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 20px 0;
+}
+.post-card:last-child {
+  border-bottom: none;
+}
+.post-card h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+.post-card h2 a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+.post-card h2 a:hover {
+  text-decoration: underline;
+}
+.post-card time {
+  font-size: 13px;
+  color: #888;
+}
+.post-card p {
+  margin: 8px 0 12px;
+}
+.read-more {
+  font-size: 14px;
+  color: #3b82f6;
+  text-decoration: none;
+}
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.site-footer {
+  border-top: 1px solid #e5e5e5;
+  padding: 20px 0;
+  font-size: 13px;
+  color: #888;
+  text-align: center;
+}
