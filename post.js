@@ -12,6 +12,12 @@ if (!post) {
     <h1>${post.title}</h1>
     <p style="color:#888;font-size:14px;margin-bottom:24px;">${post.date}</p>
     ${post.content.map(p => `<p style="margin-bottom:16px;">${p}</p>`).join("")}
+
+    <div class="post-actions">
+      <a href="edit.html?id=${post.id}" class="btn-edit">Edit</a>
+      <button id="delete-btn" class="btn-delete">Delete</button>
+    </div>
+
     <p style="margin-top:32px;"><a href="index.html">← Back to all posts</a></p>
   `;
 }

@@ -158,3 +158,33 @@ a {
 .btn-secondary:hover {
   background: #ddd;
 }
+
+.post-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+}
+.btn-edit,
+.btn-delete {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-edit {
+  background: #eef2ff;
+  color: #3b82f6;
+}
+.btn-edit:hover {
+  background: #dde5ff;
+}
+.btn-delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.btn-delete:hover {
+  background: #fecaca;
+}
