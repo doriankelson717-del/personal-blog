@@ -21,3 +21,13 @@ if (!post) {
     <p style="margin-top:32px;"><a href="index.html">← Back to all posts</a></p>
   `;
 }
+
+const deleteBtn = document.getElementById("delete-btn");
+if (deleteBtn) {
+  deleteBtn.addEventListener("click", () => {
+    const confirmed = confirm("Delete this post? This can't be undone.");
+    if (!confirmed) return;
+    deletePost(post.id);
+    window.location.href = "index.html";
+  });
+}
