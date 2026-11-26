@@ -1,8 +1,9 @@
 const listEl = document.getElementById("post-list");
 
 function renderList() {
+    const posts = getPosts();
     // Sort newest first (works because dates are ISO format)
-    const sorted = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
+    const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 
     listEl.innerHTML = sorted.map(post => `
     <article class="post-card">

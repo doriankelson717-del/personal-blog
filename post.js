@@ -2,7 +2,7 @@ const params = new URLSearchParams(window.location.search);
 const id = Number(params.get("id"));
 const container = document.getElementById("post");
 
-const post = POSTS.find(p => p.id === id);
+const post = getPost(id);
 
 if (!post) {
     container.innerHTML = "<p>Post not found. <a href='index.html'>Back to home</a></p>";
