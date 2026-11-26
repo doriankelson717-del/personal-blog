@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Post — My Blog</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Kelsen's Blog</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>New post</h1>
+
+        <form id="post-form" class="post-form">
+            <label for="title">Title</label>
+            <input id="title" name="title" type="text" required />
+
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+
+            <label for="excerpt">Excerpt</label>
+            <textarea id="excerpt" name="excerpt" rows="2" required></textarea>
+
+            <label for="content">Content (one paragraph per line)</label>
+            <textarea id="content" name="content" rows="8" required></textarea>
+
+            <div class="form-actions">
+                <button type="submit">Save post</button>
+                <a href="index.html" class="btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© 2024 Kelsen</div>
+    </footer>
+
+    <script src="posts.js"></script>
+    <script src="store.js"></script>
+    <script src="new.js"></script>
+</body>
+
+</html>
